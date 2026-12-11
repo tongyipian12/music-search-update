@@ -1,8 +1,8 @@
 {
-  "versionCode": 927,
-  "versionName": "9.2.7",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.7.apk",
-  "notes": "启动动画改为播放你的 8 秒耳机图标视频（可点击跳过），播完自动缩小飞入左上角 logo",
+  "versionCode": 928,
+  "versionName": "9.2.8",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.8.apk",
+  "notes": "启动动画恢复配乐：dex 里 setMediaPlaybackRequiresUserGesture 本就是 false，去掉前端的 muted 即可有声播放（失败自动降级静音）",
   "size": 2747371,
-  "md5": "af86df5a941b49b122942fbe2763b65a"
+  "md5": "f73c5a9b6e79ef24c3b2345250c52346"
 }
