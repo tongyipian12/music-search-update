@@ -1,8 +1,8 @@
 {
-  "versionCode": 915,
-  "versionName": "9.1.5",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.1.5.apk",
-  "notes": "更新链路验证版：本版内容与 9.1.4 相同，用于验证 App 内「检查更新 → 下载」整条链路",
+  "versionCode": 916,
+  "versionName": "9.1.6",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.1.6.apk",
+  "notes": "更新地址已内置到 APK：装完打开「软件更新」直接点检查即可，无需手动填写",
   "size": 1285040,
-  "md5": "b416aa0941698f91ef2737bd6ca2eeb3"
+  "md5": "cff163e808c1a2a672712add4b89917b"
 }
