@@ -1,8 +1,8 @@
 {
-  "versionCode": 926,
-  "versionName": "9.2.6",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.6.apk",
-  "notes": "新增启动动画：全屏耳机图标脉冲后缩小飞入左上角 logo，1.5 秒进入主界面",
-  "size": 1285040,
-  "md5": "d676d3220de6fb5b1459cbab07d5721b"
+  "versionCode": 927,
+  "versionName": "9.2.7",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.7.apk",
+  "notes": "启动动画改为播放你的 8 秒耳机图标视频（可点击跳过），播完自动缩小飞入左上角 logo",
+  "size": 2747371,
+  "md5": "af86df5a941b49b122942fbe2763b65a"
 }
