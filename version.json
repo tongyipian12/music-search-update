@@ -1,8 +1,8 @@
 {
-  "versionCode": 921,
-  "versionName": "9.2.1",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.1.apk",
-  "notes": "修复更新包下载后变成 .apk.mp3 导致「解析包时出现问题」：下载器 MIME 由 audio/mpeg 改为 application/octet-stream，不再改扩展名",
+  "versionCode": 922,
+  "versionName": "9.2.2",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.2.apk",
+  "notes": "测试版：用于验证 App 内「检查更新 → 下载 → 安装」整条链路。装 9.2.1 后点检查更新应能看到本版",
   "size": 1285040,
-  "md5": "e426c064289256e41e11b4706d244dc7"
+  "md5": "92f9e5a2ff8159c118caca87d5d571a8"
 }
