@@ -1,8 +1,8 @@
 {
-  "versionCode": 924,
-  "versionName": "9.2.4",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.4.apk",
-  "notes": "设置里新增「下载位置」：显示完整存放路径并可一键复制；下载提示也带上具体路径",
+  "versionCode": 925,
+  "versionName": "9.2.5",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.5.apk",
+  "notes": "下载提示更明确：系统通知被收起属正常，文件固定在下载/音乐搜索；更新面板同步说明",
   "size": 1285040,
-  "md5": "f0d6dc45370e93e05c6ffc95ae5261d2"
+  "md5": "e8d9c3370ffd09dabb30d5bbe24de28a"
 }
