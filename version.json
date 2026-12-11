@@ -1,8 +1,8 @@
 {
-  "versionCode": 919,
-  "versionName": "9.1.9",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.1.9.apk",
-  "notes": "更新检查改用 GitHub API 优先（实时无缓存，实测 0.9s），raw/jsDelivr 仅作兜底",
+  "versionCode": 920,
+  "versionName": "9.2.0",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.0.apk",
+  "notes": "更新地址不再外露：移除输入框与保存按钮，只保留「检查更新」，内置源自动生效",
   "size": 1285040,
-  "md5": "0d0fa7ab884edd22bc566b3ec0732745"
+  "md5": "96cdbaddf672489559cd3cb94ac3a322"
 }
