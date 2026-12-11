@@ -1,8 +1,8 @@
 {
-  "versionCode": 914,
-  "versionName": "9.1.4",
-  "url": "https://github.com/tongyipian12/music-search-update/releases/download/v9.1.4/MusicSearch-V9.1.4.apk",
-  "notes": "修复鸿蒙下载键看不见 · 补播放链路日志 · 片段自动换源 · 新增软件更新按钮",
+  "versionCode": 915,
+  "versionName": "9.1.5",
+  "url": "https://github.com/tongyipian12/music-search-update/releases/download/v9.1.5/MusicSearch-V9.1.5.apk",
+  "notes": "更新链路验证版：本版内容与 9.1.4 相同，用于验证 App 内「检查更新 → 下载」整条链路",
   "size": 1285040,
-  "md5": "2f258b7f6c39c13947232a36a79c5ea3"
+  "md5": "b416aa0941698f91ef2737bd6ca2eeb3"
 }
