@@ -1,8 +1,8 @@
 {
-  "versionCode": 916,
-  "versionName": "9.1.6",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.1.6.apk",
-  "notes": "更新地址已内置到 APK：装完打开「软件更新」直接点检查即可，无需手动填写",
+  "versionCode": 917,
+  "versionName": "9.1.7",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.1.7.apk",
+  "notes": "更新源内置多地址回退（raw 优先、jsDelivr 兜底），单地址超时也不会卡住",
   "size": 1285040,
-  "md5": "cff163e808c1a2a672712add4b89917b"
+  "md5": "97e4df9354346c851db7e09939b48cac"
 }
