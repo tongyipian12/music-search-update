@@ -1,8 +1,8 @@
 {
-  "versionCode": 917,
-  "versionName": "9.1.7",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.1.7.apk",
-  "notes": "更新源内置多地址回退（raw 优先、jsDelivr 兜底），单地址超时也不会卡住",
+  "versionCode": 918,
+  "versionName": "9.1.8",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.1.8.apk",
+  "notes": "更新源并行查询取最大版本：单源超时不拖慢，CDN 旧缓存也不会误报「已是最新」",
   "size": 1285040,
-  "md5": "97e4df9354346c851db7e09939b48cac"
+  "md5": "44b98a6a3cd9084ef893dbf118660729"
 }
