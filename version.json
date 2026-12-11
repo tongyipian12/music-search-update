@@ -1,8 +1,8 @@
 {
-  "versionCode": 923,
-  "versionName": "9.2.3",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.3.apk",
-  "notes": "移除「网易云 VIP Cookie」设置栏：不再需要粘贴第三方账号凭据，同时清掉历史遗留的 cookie 存储",
+  "versionCode": 924,
+  "versionName": "9.2.4",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.4.apk",
+  "notes": "设置里新增「下载位置」：显示完整存放路径并可一键复制；下载提示也带上具体路径",
   "size": 1285040,
-  "md5": "a955651c26b68d4ce8652ff4c372814a"
+  "md5": "f0d6dc45370e93e05c6ffc95ae5261d2"
 }
