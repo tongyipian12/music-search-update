@@ -1,8 +1,8 @@
 {
-  "versionCode": 925,
-  "versionName": "9.2.5",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.5.apk",
-  "notes": "下载提示更明确：系统通知被收起属正常，文件固定在下载/音乐搜索；更新面板同步说明",
+  "versionCode": 926,
+  "versionName": "9.2.6",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.6.apk",
+  "notes": "新增启动动画：全屏耳机图标脉冲后缩小飞入左上角 logo，1.5 秒进入主界面",
   "size": 1285040,
-  "md5": "e8d9c3370ffd09dabb30d5bbe24de28a"
+  "md5": "d676d3220de6fb5b1459cbab07d5721b"
 }
