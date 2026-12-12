@@ -1,8 +1,8 @@
 {
-  "versionCode": 928,
-  "versionName": "9.2.8",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.8.apk",
-  "notes": "启动动画恢复配乐：dex 里 setMediaPlaybackRequiresUserGesture 本就是 false，去掉前端的 muted 即可有声播放（失败自动降级静音）",
+  "versionCode": 929,
+  "versionName": "9.2.9",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.9.apk",
+  "notes": "识曲改为内录优先（AudioPlaybackCapture 不占麦克风，抖音不会因此暂停），内录失败自动回退麦克风并记住首选方式",
   "size": 2747371,
-  "md5": "f73c5a9b6e79ef24c3b2345250c52346"
+  "md5": "446a6c293d6132afd91883f51f098406"
 }
