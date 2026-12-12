@@ -1,8 +1,8 @@
 {
-  "versionCode": 931,
-  "versionName": "9.3.1",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.1.apk",
-  "notes": "识曲降噪升级：一阶滤波换成二阶 Butterworth 带通(250–5500Hz) + 20ms 帧噪声门 + 归一化；悬浮球唤起的识别固定走降噪路径",
+  "versionCode": 932,
+  "versionName": "9.3.2",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.2.apk",
+  "notes": "修复部分手机装不上：assets/sp.mp4 由 Stored 改为 Deflate 压缩后重打包",
   "size": 2751467,
-  "md5": "6a87210c3a196c39f7f3e2e08fb2ce86"
+  "md5": "2762a7747d7a28dee592084ea5d85277"
 }
