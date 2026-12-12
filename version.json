@@ -1,8 +1,8 @@
 {
-  "versionCode": 932,
-  "versionName": "9.3.2",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.2.apk",
-  "notes": "修复部分手机装不上：assets/sp.mp4 由 Stored 改为 Deflate 压缩后重打包",
+  "versionCode": 933,
+  "versionName": "9.3.3",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.3.apk",
+  "notes": "修复识曲失败 res=null/SyntaxError：amp.shazam.com 不返回 CORS 头，file:// 页面 fetch 跨域被拦成空响应；改为用 XHR 发识别请求（WebView 的 allowUniversalAccessFromFileURLs 对 XHR 有效）",
   "size": 2751467,
-  "md5": "2762a7747d7a28dee592084ea5d85277"
+  "md5": "146d566546fb12c7043c65bb0a14418f"
 }
