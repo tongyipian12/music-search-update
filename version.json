@@ -1,8 +1,8 @@
 {
-  "versionCode": 937,
-  "versionName": "9.3.7",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.7.apk",
-  "notes": "启动动画只在首次安装后播放一次（Android SharedPreferences 持久标记）· 40 秒以内曲目全链路静默屏蔽，不显示不提示",
+  "versionCode": 938,
+  "versionName": "9.3.8",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.8.apk",
+  "notes": "40 秒以内曲目全链路静默屏蔽 · 启动动画只在首次安装后播放一次 · 识曲加入自动增益与多段切片 · 内录授权 6 秒无响应自动转麦克风",
   "size": 2755563,
-  "md5": "69d59f520abdccd4258a5dba2fdecdd9"
+  "md5": "f5706d3e91523c7f7eafa49d4362f9a6"
 }
