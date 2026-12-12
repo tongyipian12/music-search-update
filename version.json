@@ -1,8 +1,8 @@
 {
-  "versionCode": 934,
-  "versionName": "9.3.4",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.4.apk",
-  "notes": "悬浮球识曲不再播放启动动画与配乐：启动音会抢音频焦点，导致正在放的歌/视频在 2 秒内被暂停。主界面启动动画保留（延后 700ms 起播）",
+  "versionCode": 935,
+  "versionName": "9.3.5",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.5.apk",
+  "notes": "提升识曲成功率：降噪带通放宽到 120–7000Hz（原来 250–5500 切掉太多指纹特征）、噪声门衰减改 25%、录音切成 3 段重叠 45% 各送 Shazam、新增音量体检提示",
   "size": 2751467,
-  "md5": "74a7a31e2da53736dc261e5962b80e05"
+  "md5": "958f7d626d4c44ed75db50cb78283c7d"
 }
