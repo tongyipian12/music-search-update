@@ -1,8 +1,8 @@
 {
-  "versionCode": 933,
-  "versionName": "9.3.3",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.3.apk",
-  "notes": "修复识曲失败 res=null/SyntaxError：amp.shazam.com 不返回 CORS 头，file:// 页面 fetch 跨域被拦成空响应；改为用 XHR 发识别请求（WebView 的 allowUniversalAccessFromFileURLs 对 XHR 有效）",
+  "versionCode": 934,
+  "versionName": "9.3.4",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.4.apk",
+  "notes": "悬浮球识曲不再播放启动动画与配乐：启动音会抢音频焦点，导致正在放的歌/视频在 2 秒内被暂停。主界面启动动画保留（延后 700ms 起播）",
   "size": 2751467,
-  "md5": "146d566546fb12c7043c65bb0a14418f"
+  "md5": "74a7a31e2da53736dc261e5962b80e05"
 }
