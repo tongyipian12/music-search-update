@@ -1,8 +1,8 @@
 {
-  "versionCode": 929,
-  "versionName": "9.2.9",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.2.9.apk",
-  "notes": "识曲改为内录优先（AudioPlaybackCapture 不占麦克风，抖音不会因此暂停），内录失败自动回退麦克风并记住首选方式",
+  "versionCode": 930,
+  "versionName": "9.3.0",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.0.apk",
+  "notes": "识曲流程提示改为：开始录音后立刻切回抖音/播放器，录音在后台服务里继续，避免 App 切前台把播放器顶到后台而暂停",
   "size": 2747371,
-  "md5": "446a6c293d6132afd91883f51f098406"
+  "md5": "4399b56d424fc566409fb99375ab5587"
 }
