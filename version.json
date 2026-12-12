@@ -1,8 +1,8 @@
 {
-  "versionCode": 935,
-  "versionName": "9.3.5",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.5.apk",
-  "notes": "提升识曲成功率：降噪带通放宽到 120–7000Hz（原来 250–5500 切掉太多指纹特征）、噪声门衰减改 25%、录音切成 3 段重叠 45% 各送 Shazam、新增音量体检提示",
-  "size": 2751467,
-  "md5": "958f7d626d4c44ed75db50cb78283c7d"
+  "versionCode": 936,
+  "versionName": "9.3.6",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.6.apk",
+  "notes": "新增酷狗听歌识曲：中文歌识别率大幅提升；酷狗与 Shazam 并行竞速，谁先命中谁显示并立即中止另一家；降噪放宽到 120–7000Hz、录音符切 3 段重叠 45% 提高命中；识曲时不再播放启动动画与配乐（避免抢音频焦点让播放器暂停）",
+  "size": 2755563,
+  "md5": "854297f1d2648881be551284026abffe"
 }
