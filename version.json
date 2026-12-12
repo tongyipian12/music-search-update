@@ -1,8 +1,8 @@
 {
-  "versionCode": 930,
-  "versionName": "9.3.0",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.0.apk",
-  "notes": "识曲流程提示改为：开始录音后立刻切回抖音/播放器，录音在后台服务里继续，避免 App 切前台把播放器顶到后台而暂停",
-  "size": 2747371,
-  "md5": "4399b56d424fc566409fb99375ab5587"
+  "versionCode": 931,
+  "versionName": "9.3.1",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.1.apk",
+  "notes": "识曲降噪升级：一阶滤波换成二阶 Butterworth 带通(250–5500Hz) + 20ms 帧噪声门 + 归一化；悬浮球唤起的识别固定走降噪路径",
+  "size": 2751467,
+  "md5": "6a87210c3a196c39f7f3e2e08fb2ce86"
 }
