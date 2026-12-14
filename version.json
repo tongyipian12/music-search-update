@@ -4,5 +4,9 @@
   "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.11.apk",
   "notes": "删除流媒体播放（m3u8/hls，页内只有直链音频）· 新增车机兼容版（minSdk 19，JS/CSS 降级适配旧车机）· 外壳加固：启动时签名校验+反调试、WebView SSL 域名白名单、外部导航拦截、下载 URL 校验 · 车机版见本 Release 附件 MusicSearch-Car-V9.3.11.apk",
   "size": 2780206,
-  "md5": "ef894adc4f07d877dad8175073a12a5d"
+  "md5": "ef894adc4f07d877dad8175073a12a5d",
+  "carUrl": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-Car-V9.3.11.apk",
+  "carSize": 2911278,
+  "carMd5": "8a9181b9d40e66965d02a7e99e78eaa7",
+  "carVersionName": "9.3.11-车机版"
 }
