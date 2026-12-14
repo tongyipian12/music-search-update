@@ -1,8 +1,8 @@
 {
-  "versionCode": 939,
-  "versionName": "9.3.9",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.9.apk",
-  "notes": "新增 Hei Music 音源（tx/kg/kw 三平台完整 FLAC，与 fish 形成双源冗余）· 修复酷狗听歌识曲签名：上传时误发整块底层缓冲导致字节范围错位（ec=20006）· 支持 m3u8/mp4 等流媒体播放（hls.js 走 CDN 不占包体）· 40 秒以内曲目全链路静默屏蔽",
+  "versionCode": 940,
+  "versionName": "9.3.10",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.10.apk",
+  "notes": "下载更新改为国内线路并发测速：把版本地址展开成 jsDelivr / GitHub 直连 / gh-proxy / ghfast / ghproxy 五条候选，各拉前 64KB 计时，4.5 秒超时，取最快的那条下载（实测 gh-proxy 1.4s，jsDelivr 22s），全部失败再回退原始地址",
   "size": 2780206,
-  "md5": "13620d63d5e9ef4403e3000ccb3c71be"
+  "md5": "5631140d892680557de22be1ccd52f51"
 }
