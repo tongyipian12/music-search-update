@@ -1,8 +1,8 @@
 {
-  "versionCode": 940,
-  "versionName": "9.3.10",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.10.apk",
-  "notes": "下载更新改为国内线路并发测速：把版本地址展开成 jsDelivr / GitHub 直连 / gh-proxy / ghfast / ghproxy 五条候选，各拉前 64KB 计时，4.5 秒超时，取最快的那条下载（实测 gh-proxy 1.4s，jsDelivr 22s），全部失败再回退原始地址",
+  "versionCode": 941,
+  "versionName": "9.3.11",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.11.apk",
+  "notes": "删除流媒体播放（m3u8/hls，页内只有直链音频）· 新增车机兼容版（minSdk 19，JS/CSS 降级适配旧车机）· 外壳加固：启动时签名校验+反调试、WebView SSL 域名白名单、外部导航拦截、下载 URL 校验 · 车机版见本 Release 附件 MusicSearch-Car-V9.3.11.apk",
   "size": 2780206,
-  "md5": "5631140d892680557de22be1ccd52f51"
+  "md5": "ef894adc4f07d877dad8175073a12a5d"
 }
