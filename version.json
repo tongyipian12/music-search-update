@@ -1,8 +1,8 @@
 {
-  "versionCode": 938,
-  "versionName": "9.3.8",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.8.apk",
-  "notes": "40 秒以内曲目全链路静默屏蔽 · 启动动画只在首次安装后播放一次 · 识曲加入自动增益与多段切片 · 内录授权 6 秒无响应自动转麦克风",
-  "size": 2755563,
-  "md5": "f5706d3e91523c7f7eafa49d4362f9a6"
+  "versionCode": 939,
+  "versionName": "9.3.9",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.9.apk",
+  "notes": "新增 Hei Music 音源（tx/kg/kw 三平台完整 FLAC，与 fish 形成双源冗余）· 修复酷狗听歌识曲签名：上传时误发整块底层缓冲导致字节范围错位（ec=20006）· 支持 m3u8/mp4 等流媒体播放（hls.js 走 CDN 不占包体）· 40 秒以内曲目全链路静默屏蔽",
+  "size": 2780206,
+  "md5": "13620d63d5e9ef4403e3000ccb3c71be"
 }
