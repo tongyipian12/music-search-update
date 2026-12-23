@@ -1,8 +1,8 @@
 {
-  "versionCode": 941,
-  "versionName": "9.3.11",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.11.apk",
-  "notes": "删除流媒体播放（m3u8/hls，页内只有直链音频）· 外壳加固：启动时签名校验+反调试、WebView SSL 域名白名单、外部导航拦截、下载 URL 校验",
-  "size": 2780206,
-  "md5": "ef894adc4f07d877dad8175073a12a5d"
+  "versionCode": 957,
+  "versionName": "9.3.11-aurora13",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@main/MusicSearch-V9.3.11-aurora13.apk",
+  "notes": "极光玻璃主题全量按键立体化（玻璃凸键/渐变强调键/圆形球键+按下回弹）；卡拉OK逐字扫色；移除无歌词压缩，歌词区保持原样；内置三源并行更新检查。",
+  "size": 2788374,
+  "md5": "7ced0c91e05ce80c9d20cb8eeddc3a8f"
 }
