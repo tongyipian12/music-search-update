@@ -1,8 +1,8 @@
 {
-  "versionCode": 957,
-  "versionName": "9.3.11-aurora13",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@9.3.11-aurora13/MusicSearch-V9.3.11-aurora13.apk",
-  "notes": "极光玻璃主题全量按键立体化（玻璃凸键/渐变强调键/圆形球键+按下回弹）；卡拉OK逐字扫色；移除无歌词压缩，歌词区保持原样；内置三源并行更新检查。",
-  "size": 2788374,
-  "md5": "7ced0c91e05ce80c9d20cb8eeddc3a8f"
+  "versionCode": 959,
+  "versionName": "9.3.11-aurora15",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@9.3.11-aurora15/MusicSearch-V9.3.11-aurora15.apk",
+  "notes": "极光15：本地歌曲显示封面+歌词（内嵌标签优先，缺则按标题歌手匹配网易云）；40秒以内试听三重封杀——列表按ms<40s/标题过滤、洛雪取链前实测音频时长丢弃试听、播放中实测不足40秒自动换源、无源则拉黑并从列表剔除跳下一首。",
+  "size": 2792470,
+  "md5": "7fab6a204f9ae67243d05998b7ade988"
 }
