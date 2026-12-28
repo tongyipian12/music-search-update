@@ -1,8 +1,8 @@
 {
-  "versionCode": 960,
-  "versionName": "9.3.11-aurora16",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@9.3.11-aurora16/MusicSearch-V9.3.11-aurora16.apk",
-  "notes": "极光16：本地歌曲显示封面+歌词；40秒以内试听三重封杀——列表按ms<40s/标题过滤、洛雪取链前实测音频时长丢弃试听、播放中实测不足40秒自动换源、无源则写入持久黑名单并从列表剔除跳下一首。",
+  "versionCode": 961,
+  "versionName": "9.3.11-aurora17",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@9.3.11-aurora17/MusicSearch-V9.3.11-aurora17.apk",
+  "notes": "极光17：更新包下载完成后自动拉起安装——下载完成即自动提示安装，无需手动到文件夹找 APK（首次会先引导允许「安装未知应用」）；「下载位置」的「复制路径」改为「一键直达」，点一下直接打开系统文件应用的下载目录。",
   "size": 2792470,
-  "md5": "d86117d3f5b0c960a22fa156878ba7e9"
+  "md5": "aeb76e037919c52b48b722c086dcc2aa"
 }
