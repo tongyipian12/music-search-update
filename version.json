@@ -1,8 +1,8 @@
 {
-  "versionCode": 959,
-  "versionName": "9.3.11-aurora15",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@9.3.11-aurora15/MusicSearch-V9.3.11-aurora15.apk",
-  "notes": "极光15：本地歌曲显示封面+歌词（内嵌标签优先，缺则按标题歌手匹配网易云）；40秒以内试听三重封杀——列表按ms<40s/标题过滤、洛雪取链前实测音频时长丢弃试听、播放中实测不足40秒自动换源、无源则拉黑并从列表剔除跳下一首。",
+  "versionCode": 960,
+  "versionName": "9.3.11-aurora16",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@9.3.11-aurora16/MusicSearch-V9.3.11-aurora16.apk",
+  "notes": "极光16：本地歌曲显示封面+歌词；40秒以内试听三重封杀——列表按ms<40s/标题过滤、洛雪取链前实测音频时长丢弃试听、播放中实测不足40秒自动换源、无源则写入持久黑名单并从列表剔除跳下一首。",
   "size": 2792470,
-  "md5": "7fab6a204f9ae67243d05998b7ade988"
+  "md5": "d86117d3f5b0c960a22fa156878ba7e9"
 }
