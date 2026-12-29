@@ -1,8 +1,8 @@
 {
-  "versionCode": 961,
-  "versionName": "9.3.11-aurora17",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@9.3.11-aurora17/MusicSearch-V9.3.11-aurora17.apk",
-  "notes": "极光17：更新包下载完成后自动拉起安装——下载完成即自动提示安装，无需手动到文件夹找 APK（首次会先引导允许「安装未知应用」）；「下载位置」的「复制路径」改为「一键直达」，点一下直接打开系统文件应用的下载目录。",
-  "size": 2792470,
-  "md5": "aeb76e037919c52b48b722c086dcc2aa"
+  "versionCode": 963,
+  "versionName": "9.3.11-aurora19",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@9.3.11-aurora19/MusicSearch-V9.3.11-aurora19.apk",
+  "notes": "极光19：播放器背景图片可调——新增「清晰度」滑杆（0–100%，越高越清晰），保留「透明度」滑杆；设置在重启后自动记住。",
+  "size": 2796566,
+  "md5": "4aa09547b1b0915df9d9c2cff2154f30"
 }
