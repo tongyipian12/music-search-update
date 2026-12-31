@@ -1,8 +1,8 @@
 {
-  "versionCode": 963,
-  "versionName": "9.3.11-aurora19",
-  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@9.3.11-aurora19/MusicSearch-V9.3.11-aurora19.apk",
-  "notes": "极光19：播放器背景图片可调——新增「清晰度」滑杆（0–100%，越高越清晰），保留「透明度」滑杆；设置在重启后自动记住。",
-  "size": 2796566,
-  "md5": "4aa09547b1b0915df9d9c2cff2154f30"
+  "versionCode": 965,
+  "versionName": "9.3.12",
+  "url": "https://cdn.jsdelivr.net/gh/tongyipian12/music-search-update@v9.3.12/MusicSearch-V9.3.12.apk",
+  "notes": "版本更新提醒：打开 App 自动检查更新，有新版本时顶部横幅提醒；点「立即更新」自动下载，完成后自动跳到系统「安装确认」页（点「稍后」下次打开再提醒）。同时修复下载完成后无法自动拉起安装的问题。",
+  "size": 2841692,
+  "md5": "970c237b2fea86349a0a84ca7c27bcdb"
 }
